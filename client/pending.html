@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html class="light" dir="rtl" lang="ar"><head>
+<title>حالة الطلب</title>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="css/auth.css">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+tailwind.config = { darkMode: "class", theme: { extend: {
+  colors: { "primary":"#2C423F","primary-hover":"#0a261c","accent":"#c5A25D","accent-light":"#e0c48a","background-light":"#f4f1ea","background-dark":"#0a0c0b","surface":"#ffffff" },
+  fontFamily: { "display":["Cairo","sans-serif"], "sans":["Cairo","sans-serif"] } } } }
+</script>
+</head>
+<body class="bg-background-light font-display text-gray-900 antialiased min-h-screen flex flex-col">
+<header class="bg-background-light/90 border-b border-accent/20">
+  <div class="max-w-3xl mx-auto px-4 h-16 flex items-center justify-between">
+    <a href="index.html" class="flex items-center gap-3">
+      <img src="images/logo.jpeg" alt="" class="h-11 w-auto object-contain">
+      <span class="text-sm font-bold">المحامي عبدالرحمن مبارك القحطاني</span>
+    </a>
+    <button type="button" data-lang-toggle data-no-i18n class="h-9 px-3 rounded-lg border border-accent/60 text-sm font-bold text-primary hover:bg-accent/10">EN</button>
+  </div>
+</header>
+
+<main class="flex-1 flex items-center justify-center px-4 py-10">
+  <div class="w-full max-w-lg rounded-2xl bg-white p-8 shadow-sm border border-accent/20 text-center">
+    <span class="material-symbols-outlined text-accent" style="font-size:56px">hourglass_top</span>
+    <h1 id="statusTitle" class="text-2xl font-bold text-primary mt-2"></h1>
+    <p id="statusText" class="text-gray-600 mt-3"></p>
+    <p id="summary" data-no-i18n class="text-sm font-bold text-accent mt-4"></p>
+    <div class="mt-6 flex flex-col sm:flex-row gap-3 justify-center">
+      <a id="againBtn" href="booking.html" class="step-hidden h-11 px-5 inline-flex items-center justify-center rounded-lg bg-primary text-accent font-bold">حجز موعد جديد</a>
+      <a href="index.html" class="h-11 px-5 inline-flex items-center justify-center rounded-lg border border-primary text-primary font-bold">العودة للرئيسية</a>
+    </div>
+  </div>
+</main>
+
+<script src="js/i18n.js"></script>
+<script src="js/common.js"></script>
+<script src="js/pending.js"></script>
+</body>
+</html>

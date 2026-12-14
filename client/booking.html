@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html class="light" dir="rtl" lang="ar"><head>
+<title>حجز استشارة</title>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="css/auth.css">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+tailwind.config = { darkMode: "class", theme: { extend: {
+  colors: { "primary":"#2C423F","primary-hover":"#0a261c","accent":"#c5A25D","accent-light":"#e0c48a","background-light":"#f4f1ea","background-dark":"#0a0c0b","surface":"#ffffff" },
+  fontFamily: { "display":["Cairo","sans-serif"], "sans":["Cairo","sans-serif"] } } } }
+</script>
+</head>
+<body class="bg-background-light font-display text-gray-900 antialiased min-h-screen">
+<header class="sticky top-0 z-40 bg-background-light/90 border-b border-accent/20 backdrop-blur-md">
+  <div class="max-w-3xl mx-auto px-4 h-16 flex items-center justify-between">
+    <a href="index.html" class="flex items-center gap-3">
+      <img src="images/logo.jpeg" alt="" class="h-11 w-auto object-contain">
+      <span class="text-sm font-bold">المحامي عبدالرحمن مبارك القحطاني</span>
+    </a>
+    <div class="flex items-center gap-2">
+      <button type="button" data-lang-toggle data-no-i18n class="h-9 px-3 rounded-lg border border-accent/60 text-sm font-bold text-primary hover:bg-accent/10">EN</button>
+      <button type="button" id="logoutBtn" class="h-9 px-3 rounded-lg border border-gray-400 text-sm text-gray-700 hover:bg-gray-100">تسجيل الخروج</button>
+    </div>
+  </div>
+</header>
+
+<main class="max-w-3xl mx-auto px-4 py-8 space-y-6">
+  <div>
+    <h1 class="text-2xl font-bold text-primary">حجز استشارة</h1>
+    <p class="text-sm text-gray-600 mt-1">اختر اليوم والساعة المناسبة، ثم عبّئ بيانات الطلب.</p>
+  </div>
+
+  <section class="rounded-2xl bg-white p-5 shadow-sm border border-accent/20">
+
+  <h2 class="font-bold text-primary mb-3">اختر تاريخ الاستشارة</h2>
+
+  <!-- اختيار السنة والشهر -->
+  <div class="grid grid-cols-2 gap-3 mb-5">
+
+    <div>
+      <label for="yearSelect" class="block text-sm font-medium mb-2">
+        السنة
+      </label>
+
+      <select
+        id="yearSelect"
+        data-no-i18n
+        class="w-full rounded-lg border-gray-300 focus:border-accent focus:ring-accent"
+      ></select>
+    </div>
+
+    <div>
+      <label for="monthSelect" class="block text-sm font-medium mb-2">
+        الشهر
+      </label>
+
+      <select
+        id="monthSelect"
+        data-no-i18n
+        class="w-full rounded-lg border-gray-300 focus:border-accent focus:ring-accent"
+      ></select>
+    </div>
+
+  </div>
+
+  <h2 class="font-bold text-primary mb-3">اختر اليوم</h2>
+  <p class="text-xs text-gray-500 mb-3">
+    متاح جميع الأيام ما عدا يوم الجمعة.
+  </p>
+
+  <div
+    id="days"
+    data-no-i18n
+    class="grid grid-cols-2 sm:grid-cols-3 gap-2"
+  ></div>
+
+</section>
+
+  <section id="slotsCard" class="step-hidden rounded-2xl bg-white p-5 shadow-sm border border-accent/20">
+    <h2 class="font-bold text-primary mb-3">اختر الساعة</h2>
+    <p class="text-xs text-gray-500 mb-3">من 9 صباحاً إلى 1 ظهراً.</p>
+    <div id="slots" data-no-i18n class="grid grid-cols-2 sm:grid-cols-4 gap-2"></div>
+  </section>
+
+  <section id="formCard" class="step-hidden rounded-2xl bg-white p-5 shadow-sm border border-accent/20">
+    <h2 class="font-bold text-primary mb-1">بيانات الطلب</h2>
+    <p class="text-sm text-accent font-bold mb-4">الموعد المختار: <span id="chosen" data-no-i18n></span></p>
+
+    <form id="reqForm" novalidate class="space-y-4">
+      <div>
+        <label class="block text-sm font-medium mb-1" for="fullName">الاسم الرباعي</label>
+        <input id="fullName" type="text" maxlength="190" placeholder="الاسم الأول واسم الأب والجد والعائلة" class="w-full rounded-lg border-gray-300 focus:border-accent focus:ring-accent">
+      </div>
+      <div class="grid sm:grid-cols-2 gap-4">
+        <div>
+          <label class="block text-sm font-medium mb-1" for="nationalId">رقم الهوية</label>
+          <input id="nationalId" type="text" inputmode="numeric" maxlength="10" dir="ltr" placeholder="1xxxxxxxxx" class="w-full rounded-lg border-gray-300 focus:border-accent focus:ring-accent">
+        </div>
+        <div>
+          <label class="block text-sm font-medium mb-1" for="phone">رقم الجوال</label>
+          <input id="phone" type="tel" inputmode="tel" maxlength="14" dir="ltr" placeholder="05xxxxxxxx" class="w-full rounded-lg border-gray-300 focus:border-accent focus:ring-accent">
+        </div>
+      </div>
+      <div>
+        <label class="block text-sm font-medium mb-1" for="email">البريد الإلكتروني</label>
+        <input id="email" type="email" readonly dir="ltr" class="w-full rounded-lg border-gray-300 bg-gray-100 text-gray-600">
+      </div>
+
+      <fieldset>
+        <legend class="block text-sm font-medium mb-2">نوع الاستشارة</legend>
+        <div class="flex gap-6">
+          <label class="flex items-center gap-2"><input type="radio" name="ctype" value="in_person" class="text-primary focus:ring-accent"><span>حضوري</span></label>
+          <label class="flex items-center gap-2"><input type="radio" name="ctype" value="online" class="text-primary focus:ring-accent"><span>أونلاين</span></label>
+        </div>
+      </fieldset>
+
+      <div id="branchBox" class="step-hidden">
+        <label class="block text-sm font-medium mb-1" for="branch">الفرع</label>
+        <select id="branch" class="w-full rounded-lg border-gray-300 focus:border-accent focus:ring-accent">
+          <option value="">اختر الفرع</option>
+          <option value="abha">أبها</option>
+          <option value="jazan">جازان</option>
+        </select>
+      </div>
+
+      <div>
+        <label class="block text-sm font-medium mb-1" for="description">وصف الطلب</label>
+        <textarea id="description" rows="5" maxlength="3000" class="w-full rounded-lg border-gray-300 focus:border-accent focus:ring-accent"></textarea>
+      </div>
+
+      <div>
+        <label class="block text-sm font-medium mb-1" for="files">المرفقات</label>
+        <input id="files" type="file" multiple accept=".pdf,.jpg,.jpeg,.png,.doc,.docx" class="block w-full text-sm">
+        <p class="text-xs text-gray-500 mt-1">PDF أو صور أو Word، حتى 5 ملفات، بحجم أقصى 5 ميجابايت للملف.</p>
+      </div>
+
+      <p id="formError" data-no-i18n class="text-sm text-red-700 min-h-[1.25rem]"></p>
+      <button id="submitBtn" type="submit" class="w-full h-12 rounded-lg bg-primary text-accent font-bold hover:bg-primary-hover transition-colors">إرسال الطلب</button>
+    </form>
+  </section>
+</main>
+
+<script src="js/i18n.js"></script>
+<script src="js/common.js"></script>
+<script src="js/booking.js"></script>
+</body>
+</html>

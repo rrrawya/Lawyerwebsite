@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>المكتبة القانونية</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&display=swap" rel="stylesheet"><style>
+  body {
+    margin: 0;
+    font-family: 'Cairo', sans-serif;
+    background: #f4f1ea;
+    color: #2c423f;
+  }
+
+  /* الشريط العلوي */
+  header {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #2c423f;
+    color: white;
+    min-height: 115px;
+    padding: 15px 85px;
+    box-sizing: border-box;
+  }
+
+  /* اللوقو في أقصى اليمين */
+  .library-logo {
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 90px;
+    height: 90px;
+    object-fit: contain;
+  }
+
+  /* عنوان القسم */
+  header h1 {
+    margin: 0;
+    font-size: 28px;
+    font-weight: bold;
+    text-align: center;
+  }
+
+  main {
+    max-width: 1000px;
+    margin: 35px auto;
+    padding: 20px;
+  }
+
+  /* بطاقات ملفات PDF */
+  .book {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    background: white;
+    padding: 18px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+    border-right: 4px solid #c5a25d;
+  }
+
+  .book span {
+    overflow-wrap: anywhere;
+    font-size: 15px;
+    font-weight: 500;
+    text-align: right;
+  }
+
+  /* زر فتح PDF */
+  .book a {
+    background: #2c423f;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 7px;
+    text-decoration: none;
+    white-space: nowrap;
+    font-size: 13px;
+  }
+
+  .book a:hover {
+    background: #c5a25d;
+    color: #2c423f;
+  }
+
+  /* زر العودة */
+  .back {
+    color: #2c423f;
+    text-decoration: none;
+    font-weight: bold;
+  }
+
+  @media (max-width: 600px) {
+    header {
+      min-height: 90px;
+      padding: 15px 65px;
+    }
+
+    .library-logo {
+      width: 65px;
+      height: 65px;
+    }
+
+    header h1 {
+      font-size: 21px;
+    }
+
+    main {
+      margin: 20px auto;
+      padding: 15px;
+    }
+
+    .book {
+      padding: 12px;
+      gap: 10px;
+    }
+
+    .book span {
+      font-size: 13px;
+    }
+
+    .book a {
+      padding: 9px;
+      font-size: 12px;
+    }
+  }
+
+/* مسار المكتبة أعلى اليسار */
+.library-breadcrumb {
+  position: absolute;
+  left: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  direction: rtl;
+  font-size: 13px;
+  font-weight: 600;
+  color: #ffffff;
+  white-space: nowrap;
+}
+
+.library-breadcrumb a {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.library-breadcrumb a:hover {
+  color: #c5a25d;
+}
+
+.library-breadcrumb .arrow {
+  color: #c5a25d;
+}
+
+/* خط العنوان */
+header h1 {
+  font-family: 'Cairo', sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+/* الجوال */
+@media (max-width: 700px) {
+  header {
+    padding-bottom: 50px;
+  }
+
+  .library-breadcrumb {
+    top: auto;
+    bottom: 12px;
+    left: 12px;
+    transform: none;
+    font-size: 11px;
+  }
+
+  header h1 {
+    font-size: 19px;
+  }
+}</style>
+</head>
+<body>
+
+<header>
+
+  <!-- اللوقو أقصى اليمين -->
+  <img
+    src="images/logo.png"
+    alt="شعار مكتب المحامي عبدالرحمن مبارك القحطاني"
+    class="library-logo"
+  >
+
+  <!-- عنوان القسم بالمنتصف -->
+  <h1 id="title">المكتبة القانونية</h1>
+
+  <!-- مسار المكتبة على اليسار -->
+  <div class="library-breadcrumb">
+    <a href="index.html#library">المكتبة القانونية</a>
+    <span class="arrow">←</span>
+    <span id="breadcrumbCategory"></span>
+  </div>
+
+</header>
+
+<main>
+  <a href="index.html#library" class="back">← العودة للمكتبة القانونية</a>
+  <div id="books" style="margin-top:30px"></div>
+</main>
+
+<script>
+  const params = new URLSearchParams(window.location.search);
+  const category = params.get("category");
+
+  const allowed = [
+    "الأنظمة واللوائح",
+    "السوابق القضائية",
+    "ملفات متنوعة",
+    "الكتب القانونية",
+    "مواقع قانونية"
+  ];
+
+  const title = document.getElementById("title");
+  const books = document.getElementById("books");
+
+  if (!allowed.includes(category)) {
+    title.textContent = "القسم غير موجود";
+  } else {
+    title.textContent = category;
+    document.getElementById("breadcrumbCategory").textContent = category;
+
+    // قسم المواقع القانونية فقط
+    if (category === "مواقع قانونية") {
+
+      const websites = [
+        {
+          name: "وزارة العدل السعودية",
+          url: "https://www.moj.gov.sa/"
+        },
+        {
+          name: "هيئة الخبراء بمجلس الوزراء – الأنظمة السعودية",
+          url: "https://laws.boe.gov.sa/"
+        },
+        {
+          name: "منصة ناجز",
+          url: "https://najiz.sa/"
+        },
+        {
+          name: "البوابة القانونية لوزارة العدل",
+          url: "https://laws.moj.gov.sa/"
+        },
+        {
+          name: "ديوان المظالم",
+          url: "https://www.bog.gov.sa/"
+        },
+        {
+          name: "المركز السعودي للتحكيم التجاري",
+          url: "https://scca.org.sa/"
+        },
+        {
+          name: "هيئة حقوق الإنسان",
+          url: "https://www.hrc.gov.sa/"
+        },
+        {
+          name: "الهيئة السعودية للمحامين",
+          url: "https://sba.gov.sa/"
+        },
+        {
+          name: "الجمعية العلمية القضائية السعودية (قضاء)",
+          url: "https://qadha.org.sa/"
+        }
+      ];
+
+      websites.forEach(site => {
+        const item = document.createElement("div");
+        item.className = "book";
+
+        const name = document.createElement("span");
+        name.textContent = site.name;
+
+        const link = document.createElement("a");
+        link.href = site.url;
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+        link.textContent = "زيارة الموقع";
+
+        item.append(name, link);
+        books.appendChild(item);
+      });
+
+    } else {
+
+      // الأقسام الأخرى: عرض ملفات PDF كما كانت
+      fetch("/api/library?category=" + encodeURIComponent(category))
+        .then(response => {
+          if (!response.ok) throw new Error("تعذر تحميل الملفات");
+          return response.json();
+        })
+        .then(files => {
+          if (!files.length) {
+            books.textContent = "لا توجد ملفات في هذا القسم.";
+            return;
+          }
+
+          files.forEach(file => {
+            const item = document.createElement("div");
+            item.className = "book";
+
+            const name = document.createElement("span");
+            name.textContent = file.name;
+
+            const link = document.createElement("a");
+            link.href = file.url;
+            link.target = "_blank";
+            link.rel = "noopener noreferrer";
+            link.textContent = "فتح PDF";
+
+            item.append(name, link);
+            books.appendChild(item);
+          });
+        })
+        .catch(() => {
+          books.textContent = "تعذر عرض الملفات. تأكدي من تشغيل السيرفر.";
+        });
+
+    }
+  }
+</script>
+
+</body>
+</html>

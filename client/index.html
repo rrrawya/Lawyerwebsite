@@ -1,0 +1,851 @@
+<!DOCTYPE html>
+<html class="light" dir="rtl" lang="ar"><head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>المحامي عبدالرحمن مبارك القحطاني للمحاماة والاستشارات القانونية</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&amp;family=Inter:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+ <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="css/auth.css">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#2C423F", 
+                        "primary-hover": "#0a261c",
+                        "accent": "#c5A25D",  
+                        "accent-light": "#e0c48a",
+                        "background-light": "#f4f1ea", 
+                        "background-dark": "#0a0c0b", 
+                        "surface": "#ffffff",
+                    },
+                   fontFamily: {
+                        "display": ["Cairo", "sans-serif"],
+                         "sans": ["Cairo", "sans-serif"],
+                               },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "2xl": "1rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+    <style>
+@media (max-width: 600px) {
+  html, body {
+    max-width: 100%;
+    overflow-x: hidden;
+  }
+
+  h1 {
+    font-size: 26px !important;
+    line-height: 1.5 !important;
+    white-space: normal !important;
+    overflow-wrap: anywhere;
+  }
+
+  h1 span {
+    font-size: inherit !important;
+    line-height: inherit !important;
+    white-space: normal !important;
+  }
+}
+</style>
+<style>
+@media (max-width: 767px) {
+
+  /* المربع المكتوب فوق الصورة الرئيسية */
+  section:first-of-type .absolute.bottom-6.right-6 {
+    display: block !important;
+    position: absolute !important;
+    bottom: 5px !important;
+    right: 5px !important;
+    left: auto !important;
+
+    width: 105px !important;
+    max-width: 105px !important;
+    padding: 6px !important;
+    border-radius: 6px !important;
+  }
+
+  section:first-of-type .absolute.bottom-6.right-6 p {
+    font-size: 9px !important;
+    line-height: 1.4 !important;
+    margin: 0 !important;
+  }
+
+  /* المربع المكتوب فوق صورة عن المكتب */
+  #about .absolute.-bottom-6.-left-4 {
+    display: block !important;
+    position: absolute !important;
+    bottom: 5px !important;
+    left: 5px !important;
+    right: auto !important;
+
+    width: 105px !important;
+    max-width: 105px !important;
+    padding: 6px !important;
+    border-radius: 6px !important;
+  }
+
+  #about .absolute.-bottom-6.-left-4 p {
+    font-size: 9px !important;
+    line-height: 1.5 !important;
+    margin: 0 !important;
+  }
+
+}
+</style>
+<style>
+/* المكتبة القانونية */
+#library {
+  padding: 70px 20px;
+  background: #f4f1ea;
+  text-align: center;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+#library .library-title {
+  font-size: 36px;
+  font-weight: bold;
+  color: #243f38;
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+#library .library-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+#library .library-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: white;
+  padding: 22px 15px;
+  border-radius: 12px;
+  border-bottom: 4px solid #b99543;
+  box-shadow: 0 4px 18px rgba(0,0,0,0.07);
+  text-decoration: none;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+#library .library-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: contain;
+}
+
+#library .library-card h3 {
+  font-size: 20px;
+  font-weight: bold;
+  color: #a88638;
+  margin-top: 15px;
+  text-align: center;
+}
+
+/* المكتبة على الجوال فقط */
+@media (max-width: 767px) {
+  #library {
+    padding: 35px 10px;
+  }
+
+  #library .library-title {
+    font-size: 22px;
+    margin-bottom: 22px;
+  }
+
+  #library .library-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  #library .library-card {
+    padding: 8px 4px;
+    border-radius: 8px;
+  }
+
+  #library .library-card img {
+    height: 75px;
+  }
+
+  #library .library-card h3 {
+    font-size: 10px;
+    line-height: 1.5;
+    margin-top: 7px;
+    overflow-wrap: anywhere;
+  }
+}
+</style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-900 dark:text-gray-100 antialiased overflow-x-hidden min-h-screen flex flex-col relative selection:bg-accent selection:text-white">
+<header class="sticky top-0 z-40 w-full bg-background-light/90 dark:bg-background-dark/95 border-b border-accent/20 dark:border-gray-800 backdrop-blur-md">
+
+  <div class="w-full px-0 sm:px-2 lg:px-3">
+
+    <div class="flex items-center justify-between gap-2 min-h-[76px]">
+
+      <!-- الشعار واسم المكتب: أقصى اليمين -->
+      <div class="flex items-center gap-2 shrink-0">
+
+        <img
+          src="images/logo.png"
+          alt="شعار مكتب المحامي عبدالرحمن مبارك القحطاني"
+          class="h-14 w-14 md:h-16 md:w-16 object-contain shrink-0"
+        >
+
+        <div class="flex flex-col min-w-0">
+          <div class="text-[10px] sm:text-xs lg:text-sm font-bold leading-tight whitespace-nowrap">
+            المحامي عبدالرحمن مبارك القحطاني
+          </div>
+
+          <span class="text-[8px] sm:text-[10px] lg:text-xs leading-tight whitespace-nowrap">
+            للمحاماة والاستشارات القانونية
+          </span>
+        </div>
+
+      </div>
+
+      <!-- روابط الأقسام -->
+      <nav
+        id="menu"
+        class="fixed top-0 right-0 h-full w-64 bg-[#f4f1ea] z-[9999]
+        shadow-2xl border-l border-accent/20
+        transform translate-x-full transition-transform duration-300
+        md:static md:translate-x-0 md:flex md:h-auto md:w-auto
+        md:bg-transparent md:shadow-none md:border-0
+        flex flex-col md:flex-row items-start md:items-center
+        gap-6 md:gap-3 lg:gap-5 p-6 md:p-0"
+      >
+
+        <a class="text-sm font-medium text-gray-800 hover:text-accent transition-colors dark:text-gray-300 dark:hover:text-accent" href="#">الرئيسية</a>
+
+        <a class="text-sm font-medium text-gray-800 hover:text-accent transition-colors dark:text-gray-300 dark:hover:text-accent" href="#about">عن المكتب</a>
+
+        <a class="text-sm font-medium text-gray-800 hover:text-accent transition-colors dark:text-gray-300 dark:hover:text-accent" href="#services">خدماتنا</a>
+
+        <a class="text-sm font-medium text-gray-800 hover:text-accent transition-colors dark:text-gray-300 dark:hover:text-accent" href="#licenses">التراخيص</a>
+
+        <a class="text-sm font-medium text-gray-800 hover:text-accent transition-colors dark:text-gray-300 dark:hover:text-accent" href="#library">المكتبة القانونية</a>
+
+        <a class="text-sm font-medium text-gray-800 hover:text-accent transition-colors dark:text-gray-300 dark:hover:text-accent" href="#contact">تواصل معنا</a>
+
+      </nav>
+
+      <!-- أزرار الحساب واللغة -->
+      <div class="flex items-center gap-2 shrink-0">
+
+        <!-- تسجيل الدخول -->
+        <button
+          type="button"
+          id="loginBtn"
+          class="h-9 px-3 text-xs lg:text-sm rounded-lg border border-primary text-primary font-bold hover:bg-primary hover:text-accent transition-colors"
+        >
+          تسجيل دخول
+        </button>
+
+        <!-- حالة الطلب: يظهر بعد تسجيل الدخول -->
+        <a
+          id="requestStatusBtn"
+          href="pending.html"
+          style="display:none"
+          class="h-9 px-3 items-center justify-center rounded-lg border border-accent text-primary text-xs lg:text-sm font-bold hover:bg-accent/10 transition-colors"
+        >
+          حالة الطلب
+        </a>
+
+        <!-- تسجيل الخروج -->
+        <button
+          type="button"
+          id="logoutBtn"
+          style="display:none"
+          class="h-9 px-3 rounded-lg border border-gray-400 text-gray-700 text-xs lg:text-sm hover:bg-gray-100 transition-colors"
+        >
+          تسجيل الخروج
+        </button>
+
+        <!-- اللغة الإنجليزية -->
+        <button
+          type="button"
+          data-lang-toggle
+          data-no-i18n
+          class="h-9 px-3 text-xs lg:text-sm rounded-lg border border-accent/60 font-bold text-primary hover:bg-accent/10 transition-colors"
+        >
+          EN
+        </button>
+
+        <!-- زر الحجز الأصلي: مخفي للمحافظة على توافق الأكواد -->
+        <a
+          id="bookBtn"
+          href="booking.html"
+          style="display:none"
+          class="hidden"
+        >
+          احجز استشارة
+        </a>
+
+        <!-- زر القائمة للجوال -->
+        <button
+          type="button"
+          onclick="toggleMenu()"
+          class="md:hidden"
+          aria-label="فتح القائمة"
+        >
+          <span class="material-symbols-outlined">menu</span>
+        </button>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- خلفية قائمة الجوال -->
+  <div
+    id="overlay"
+    onclick="toggleMenu()"
+    class="fixed inset-0 bg-black/30 hidden z-[9998]"
+  ></div>
+
+</header>
+
+<section class="relative w-full py-12 md:py-20 lg:py-24 overflow-hidden">
+<div class="absolute top-0 right-0 -mr-20 -mt-20 w-[500px] h-[500px] bg-accent/5 rounded-full blur-3xl"></div>
+<div class="absolute bottom-0 left-0 -ml-20 -mb-20 w-[400px] h-[400px] bg-primary/5 rounded-full blur-3xl"></div>
+<div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-6 md:gap-12 items-center">
+<div class="flex flex-col gap-3 md:gap-8 order-2 lg:order-1 text-right min-w-0">
+<div class="inline-flex w-fit items-center rounded-full border border-accent/40 bg-white/50 dark:bg-white/5 px-4 py-1.5 text-sm font-medium text-primary dark:text-accent backdrop-blur-sm shadow-sm">
+<span class="ml-2 inline-block size-2 rounded-full bg-accent animate-pulse"></span>
+                        شريكك القانوني الموثوق
+                    </div>
+<h1 class="text-4xl md:text-3xl lg:text-4xl font-black leading-relaxed tracking-tight text-primary dark:text-white">
+  المحامي والموثق 
+  <span class="text-accent text-4xl md:text-5x1 whitespace-nowrap">
+    عبدالرحمن مبارك القحطاني
+  </span>
+</h1>
+<div class="relative pl-6 border-r-4 border-accent">
+<p class="text-lg md:text-xl text-gray-700 dark:text-gray-300 leading-relaxed font-medium">
+                           نقدّم خدمات قانونية متكاملة في مختلف القضايا، وفق الأنظمة المعمول بها في المملكة العربية السعودية، مع عناية دقيقة بدراسة كل قضية وتحليلها، ومتابعتها أمام الجهات المختصة بما يكفل حماية حقوق عملائنا وتعزيز قوة موقفهم القانونية.
+                        </p>
+</div>
+<div class="flex flex-col sm:flex-row gap-4 mt-2">
+<a href="https://wa.me/966564666226" target="_blank" class="hidden sm:flex items-center justify-center h-10 px-5 gap-2 rounded-lg bg-primary text-accent">
+    <span class="material-symbols-outlined !text-[18px]">chat</span>
+    <span> تواصل معنا عبر الواتساب</span>
+</a>
+<a href="#services" class="flex items-center justify-center h-14 px-8 rounded-lg border-2 border-primary/10 bg-white dark:bg-white/5 text-primary dark:text-white text-base font-bold hover:bg-gray-50 dark:hover:bg-white/10 hover:border-accent transition-all">
+    خدماتنا
+</a>
+</div>
+</div>
+<div class="relative order-1 lg:order-2 w-full max-w-[220px] lg:max-w-none mx-auto h-[165px] lg:h-full min-h-0 lg:min-h-[450px]">
+<div class="absolute inset-0 bg-gradient-to-tr from-accent/20 to-primary/20 rounded-2xl transform rotate-3 scale-[0.98] z-0"></div>
+<div class="absolute inset-0 bg-primary rounded-2xl transform -rotate-2 scale-[0.98] z-0 opacity-10"></div>
+<div class="relative w-full h-full rounded-2xl overflow-hidden shadow-2xl z-10 aspect-[4/3] bg-gray-100 dark:bg-gray-800 group border border-white/20">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-1000 group-hover:scale-105" data-alt="Close up of a golden scales of justice on a wooden table in a law office" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDRWT9hCGVt4Dt3UU_J1GhmnIJhzAxp5w72GTyUDob55lfWqg-ALZLAIm-FEoLjJlVNaJQN04OfTJwno62CMXo6YEtrmYx0Flm_vfG5KlPz3UuYTRvjT3v0B_P75QO59ddljhYRFQFkkp0qTgAsSFKLbEvh2rGCcF6oVgcTVEQ9UxavWQVE7ha6VOtGvU97IEt4BMot2IMpO1IdAnuChYNhQ69C5uRzihV5zlHj9-d0mFAb5fObXLFOxf2XDi3wv02Yzoh8MGxZUWb1');">
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-primary/20 to-transparent"></div>
+<div class="absolute bottom-6 right-6 bg-white/95 dark:bg-black/80 backdrop-blur p-4 rounded-xl border-r-4 border-accent shadow-lg max-w-[240px]">
+<p class="text-primary dark:text-white font-bold text-sm">التزامنا بالتميز</p>
+<p class="text-xs text-gray-500 mt-1">حماية حقوقك هي أولويتنا القصوى</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-16 md:py-24 relative overflow-hidden bg-background-light dark:bg-background-dark" id="about">
+<div class="absolute inset-0 opacity-[0.03]" style="background-image: radial-gradient(#10392b 1px, transparent 1px); background-size: 20px 20px;"></div>
+<div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+<div class="flex flex-col md:flex-row gap-6 md:gap-12 lg:gap-20 items-center">
+<div class="w-[180px] md:w-1/2 relative mx-auto md:mx-0">
+<div class="absolute inset-0 bg-accent translate-x-3 translate-y-3 rounded-2xl"></div>
+<div class="aspect-[4/3] rounded-2xl overflow-hidden shadow-xl bg-gray-200 relative">
+<div class="w-full h-full bg-cover bg-center hover:scale-105 transition-transform duration-700" data-alt="Minimalist modern meeting room with glass walls in a law firm" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCdUbsMZspkt4vEPn1UGcyhxerDzDvpSAmwu7-uwtaa5ODj8vqfPD80bcv3NBZ5D0pdJx1DV6t67-g4KdQ5TSDoY7WTZ6MHjwefLLUs066KY3KMJuh9SGsI27fcQMRD6b_-bSz4N15KzKGM394tRIO93er--FsadipYplB9-uQ_9SJyvPIqLIDGc3YC0QvZBiAopuuq04E9s_eMy_sLbg0Xy1qph8B4c5Sh2Tfjtvr8o5UtxUbN2QufDmrLcvLtmUp87osH9fasG4RJ');">
+</div>
+</div>
+<div class="absolute -bottom-6 -left-4 md:-left-8 bg-primary p-6 rounded-lg shadow-xl border-r-4 border-accent max-w-[240px]">
+<p class="text-white text-sm font-medium leading-relaxed italic">"العدالة ليست مجرد مهنة، بل هي أمانة نسعى لتأديتها بكل إخلاص"</p>
+</div>
+</div>
+<div class="w-full md:w-1/2 min-w-0 flex flex-col gap-3 md:gap-8">
+<div>
+<h2 class="text-3xl font-bold text-primary dark:text-white mb-2">عن المكتب</h2>
+<h3 class="text-xl text-accent font-bold">المحامي عبدالرحمن القحطاني</h3>
+</div>
+<p class="text-gray-700 dark:text-gray-300 leading-loose text-lg">
+                        يتميز مكتبنا بخبرة واسعة في المجال القانوني وسجل حافل بالإنجازات في مختلف القضايا التجارية والمدنية والجنائية. نؤمن بأن المحاماة رسالة سامية قبل أن تكون مهنة، ولذلك نضع مصلحة العميل فوق كل اعتبار.
+                    </p>
+<ul class="space-y-4">
+<li class="flex items-center gap-4 p-3 bg-white dark:bg-white/5 rounded-lg border border-gray-100 dark:border-gray-800 shadow-sm">
+<div class="size-8 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[18px]">check</span>
+</div>
+<span class="text-gray-800 dark:text-gray-200 font-medium">فريق قانوني متخصص ومرخص</span>
+</li>
+<li class="flex items-center gap-4 p-3 bg-white dark:bg-white/5 rounded-lg border border-gray-100 dark:border-gray-800 shadow-sm">
+<div class="size-8 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[18px]">lock</span>
+</div>
+<span class="text-gray-800 dark:text-gray-200 font-medium">سرية تامة لجميع المعلومات</span>
+</li>
+<li class="flex items-center gap-4 p-3 bg-white dark:bg-white/5 rounded-lg border border-gray-100 dark:border-gray-800 shadow-sm">
+<div class="size-8 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[18px]">lightbulb</span>
+</div>
+<span class="text-gray-800 dark:text-gray-200 font-medium">حلول قانونية مبتكرة وفعالة</span>
+</li>
+</ul>
+
+
+
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-16 lg:py-24 bg-white dark:bg-[#0f1210]" id="services">
+<div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex flex-col gap-16">
+<div class="flex flex-col gap-4 max-w-3xl border-r-4 border-accent pr-6">
+<h2 class="text-3xl md:text-4xl font-bold text-primary dark:text-white">مجالات تخصصنا</h2>
+<p class="text-gray-600 dark:text-gray-300 text-lg">نقدم مجموعة شاملة من الخدمات القانونية لتلبية احتياجات الأفراد والشركات في المملكة العربية السعودية.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<div class="group flex flex-col gap-6 p-8 rounded-2xl border border-gray-100 dark:border-gray-800 bg-background-light dark:bg-[#151a16] hover:border-accent hover:shadow-xl hover:-translate-y-1 transition-all duration-300 relative overflow-hidden">
+<div class="absolute top-0 right-0 w-24 h-24 bg-accent/5 rounded-bl-full -mr-4 -mt-4 transition-transform group-hover:scale-150 group-hover:bg-accent/10"></div>
+<div class="size-14 rounded-xl bg-primary text-accent flex items-center justify-center shadow-lg group-hover:bg-accent group-hover:text-primary transition-colors duration-300 relative z-10">
+<span class="material-symbols-outlined !text-[32px]">gavel</span>
+</div>
+<div class="flex flex-col gap-3 relative z-10">
+<h3 class="text-2xl font-bold text-primary dark:text-white group-hover:text-accent transition-colors">استشارات قانونية</h3>
+<p class="text-gray-600 dark:text-gray-400 leading-relaxed text-base">
+                                تقديم المشورة القانونية الدقيقة لحماية مصالحك في مختلف القضايا التجارية والشخصية، بدقة ومهنية عالية.
+                            </p>
+</div>
+</div>
+<div class="group flex flex-col gap-6 p-8 rounded-2xl border border-gray-100 dark:border-gray-800 bg-background-light dark:bg-[#151a16] hover:border-accent hover:shadow-xl hover:-translate-y-1 transition-all duration-300 relative overflow-hidden">
+<div class="absolute top-0 right-0 w-24 h-24 bg-accent/5 rounded-bl-full -mr-4 -mt-4 transition-transform group-hover:scale-150 group-hover:bg-accent/10"></div>
+<div class="size-14 rounded-xl bg-primary text-accent flex items-center justify-center shadow-lg group-hover:bg-accent group-hover:text-primary transition-colors duration-300 relative z-10">
+<span class="material-symbols-outlined !text-[32px]">description</span>
+</div>
+<div class="flex flex-col gap-3 relative z-10">
+<h3 class="text-2xl font-bold text-primary dark:text-white group-hover:text-accent transition-colors">صياغة العقود</h3>
+<p class="text-gray-600 dark:text-gray-400 leading-relaxed text-base">
+                                صياغة ومراجعة العقود بمهنية عالية لضمان حقوقك وتقليل المخاطر القانونية المحتملة في تعاملاتك.
+                            </p>
+</div>
+</div>
+<div class="group flex flex-col gap-6 p-8 rounded-2xl border border-gray-100 dark:border-gray-800 bg-background-light dark:bg-[#151a16] hover:border-accent hover:shadow-xl hover:-translate-y-1 transition-all duration-300 relative overflow-hidden">
+<div class="absolute top-0 right-0 w-24 h-24 bg-accent/5 rounded-bl-full -mr-4 -mt-4 transition-transform group-hover:scale-150 group-hover:bg-accent/10"></div>
+<div class="size-14 rounded-xl bg-primary text-accent flex items-center justify-center shadow-lg group-hover:bg-accent group-hover:text-primary transition-colors duration-300 relative z-10">
+<span class="material-symbols-outlined !text-[32px]">balance</span>
+</div>
+<div class="flex flex-col gap-3 relative z-10">
+<h3 class="text-2xl font-bold text-primary dark:text-white group-hover:text-accent transition-colors">التمثيل القضائي</h3>
+<p class="text-gray-600 dark:text-gray-400 leading-relaxed text-base">
+                                تمثيل العملاء أمام كافة المحاكم والجهات القضائية والدفاع عن حقوقهم بكل اقتدار وخبرة طويلة.
+                            </p>
+</div>
+</div>
+
+<div class="group flex flex-col gap-6 p-8 rounded-2xl border border-gray-100 dark:border-gray-800 bg-background-light dark:bg-[#151a16] hover:border-accent hover:shadow-xl hover:scale-105 transition-all duration-300">
+    <div class="absolute top-0 right-0 w-24 h-24 bg-accent/5 rounded-bl-full -mr-4 -mt-4 transition-transform group-hover:scale-150 group-hover:bg-accent/10"></div>
+    <div class="size-14 rounded-xl bg-primary text-accent flex items-center justify-center shadow-lg group-hover:bg-accent group-hover:text-primary transition-colors">
+        <span class="material-symbols-outlined !text-[32px]">account_balance</span>
+    </div>
+    
+    <div class="flex flex-col gap-3 relative z-10">
+        <h3 class="text-2xl font-bold text-primary dark:text-white group-hover:text-accent transition-colors">الترافع والتقاضي</h3>
+        <p class="text-gray-600 dark:text-gray-400 leading-relaxed text-base">
+            تقديم خدمة الترافع والتقاضي أمام المحاكم والجهات العدلية على اختلاف أنواعها ودرجاتها القضائية.
+        </p>
+    </div>
+</div>
+
+
+<div class="group flex flex-col gap-6 p-8 rounded-2xl border border-gray-100 dark:border-gray-800 bg-background-light dark:bg-[#151a16] hover:border-accent hover:shadow-xl hover:scale-105 transition-all duration-300">
+    <div class="absolute top-0 right-0 w-24 h-24 bg-accent/5 rounded-bl-full -mr-4 -mt-4 transition-transform group-hover:scale-150 group-hover:bg-accent/10"></div>
+    <div class="size-14 rounded-xl bg-primary text-accent flex items-center justify-center shadow-lg group-hover:bg-accent group-hover:text-primary transition-colors">
+        <span class="material-symbols-outlined !text-[32px]">family_restroom</span>
+    </div>
+    
+    <div class="flex flex-col gap-3 relative z-10">
+        <h3 class="text-2xl font-bold text-primary dark:text-white group-hover:text-accent transition-colors">قضايا الأحوال الشخصية</h3>
+        <p class="text-gray-600 dark:text-gray-400 leading-relaxed text-base">
+            مختصون في قضايا محكمة الأحوال الشخصية: من طلاق وفسخ وخلع، والحضانة والنفقة وصكوك الولاية.
+        </p>
+    </div>
+</div>
+
+
+<div class="group flex flex-col gap-6 p-8 rounded-2xl border border-gray-100 dark:border-gray-800 bg-background-light dark:bg-[#151a16] hover:border-accent hover:shadow-xl hover:scale-105 transition-all duration-300">
+    <div class="absolute top-0 right-0 w-24 h-24 bg-accent/5 rounded-bl-full -mr-4 -mt-4 transition-transform group-hover:scale-150 group-hover:bg-accent/10"></div>
+    <div class="size-14 rounded-xl bg-primary text-accent flex items-center justify-center shadow-lg group-hover:bg-accent group-hover:text-primary transition-colors">
+        <span class="material-symbols-outlined !text-[32px]">home_work</span>
+    </div>
+    
+    <div class="flex flex-col gap-3 relative z-10">
+        <h3 class="text-2xl font-bold text-primary dark:text-white group-hover:text-accent transition-colors">التسجيل العيني للعقارات</h3>
+        <p class="text-gray-600 dark:text-gray-400 leading-relaxed text-base">
+            نقدم خدمات التسجيل العيني للعقارات المسجلة لدى الهيئة العامة للعقار من خلال "نقل الملكية، وإدارة الحقوق والقيود والالتزامات الخاصة بالعقار".
+        </p>
+    </div>
+</div>
+
+
+<div class="group flex flex-col gap-6 p-8 rounded-2xl border border-gray-100 dark:border-gray-800 bg-background-light dark:bg-[#151a16] hover:border-accent hover:shadow-xl hover:scale-105 transition-all duration-300">
+    <div class="absolute top-0 right-0 w-24 h-24 bg-accent/5 rounded-bl-full -mr-4 -mt-4 transition-transform group-hover:scale-150 group-hover:bg-accent/10"></div>
+    <div class="size-14 rounded-xl bg-primary text-accent flex items-center justify-center shadow-lg group-hover:bg-accent group-hover:text-primary transition-colors">
+        <span class="material-symbols-outlined !text-[32px]">verified</span>
+    </div>
+    
+    <div class="flex flex-col gap-3 relative z-10">
+        <h3 class="text-2xl font-bold text-primary dark:text-white group-hover:text-accent transition-colors">التوثيق القانوني</h3>
+        <p class="text-gray-600 dark:text-gray-400 leading-relaxed text-base">
+            نقدم خدمة التوثيق للأفراد والشركات تشمل "إفراغ العقار، والإقرار المالي، ورهن العقار وفكه، وإنشاء الوكالات الفردية والشركات وفسخ الوكالات".
+        </p>
+    </div>
+</div>
+
+
+<div class="group flex flex-col gap-6 p-8 rounded-2xl border border-gray-100 dark:border-gray-800 bg-background-light dark:bg-[#151a16] hover:border-accent hover:shadow-xl hover:scale-105 transition-all duration-300">
+    <div class="absolute top-0 right-0 w-24 h-24 bg-accent/5 rounded-bl-full -mr-4 -mt-4 transition-transform group-hover:scale-150 group-hover:bg-accent/10"></div>
+    <div class="size-14 rounded-xl bg-primary text-accent flex items-center justify-center shadow-lg group-hover:bg-accent group-hover:text-primary transition-colors">
+        <span class="material-symbols-outlined !text-[32px]">mosque</span>
+    </div>
+    
+    <div class="flex flex-col gap-3 relative z-10">
+        <h3 class="text-2xl font-bold text-primary dark:text-white group-hover:text-accent transition-colors">الأوقاف والوصايا والتركات</h3>
+        <p class="text-gray-600 dark:text-gray-400 leading-relaxed text-base">
+            نوضح كيفية إنشاء الأوقاف والوصايا وقسمة التركات لحماية ثرواتك وضمان توزيعها وفقًا لرغباتك ولتحقيق العدالة والاستدامة.
+        </p>
+    </div>
+</div>
+
+
+<div class="group flex flex-col gap-6 p-8 rounded-2xl border border-gray-100 dark:border-gray-800 bg-background-light dark:bg-[#151a16] hover:border-accent hover:shadow-xl hover:scale-105 transition-all duration-300">
+    <div class="absolute top-0 right-0 w-24 h-24 bg-accent/5 rounded-bl-full -mr-4 -mt-4 transition-transform group-hover:scale-150 group-hover:bg-accent/10"></div>
+    <div class="size-14 rounded-xl bg-primary text-accent flex items-center justify-center shadow-lg group-hover:bg-accent group-hover:text-primary transition-colors">
+        <span class="material-symbols-outlined !text-[32px]">contract</span>
+    </div>
+    
+    <div class="flex flex-col gap-3 relative z-10">
+        <h3 class="text-2xl font-bold text-primary dark:text-white group-hover:text-accent transition-colors">خدمات قانونية بعقود سنوية</h3>
+        <p class="text-gray-600 dark:text-gray-400 leading-relaxed text-base">
+            خدمة مخصصة للمصارف وشركات التمويل والتحصيل، لتلبي احتياجات التحصيل المالي للسندات التنفيذية التي أعطاها النظام قوة السند التنفيذي.
+        </p>
+    </div>
+</div>
+
+
+<div class="group flex flex-col gap-6 p-8 rounded-2xl border border-gray-100 dark:border-gray-800 bg-background-light dark:bg-[#151a16] hover:border-accent hover:shadow-xl hover:scale-105 transition-all duration-300">
+    <div class="absolute top-0 right-0 w-24 h-24 bg-accent/5 rounded-bl-full -mr-4 -mt-4 transition-transform group-hover:scale-150 group-hover:bg-accent/10"></div>
+    <div class="size-14 rounded-xl bg-primary text-accent flex items-center justify-center shadow-lg group-hover:bg-accent group-hover:text-primary transition-colors">
+        <span class="material-symbols-outlined !text-[32px]">business</span>
+    </div>
+    
+    <div class="flex flex-col gap-3 relative z-10">
+        <h3 class="text-2xl font-bold text-primary dark:text-white group-hover:text-accent transition-colors">الخدمات الحكومية</h3>
+        <p class="text-gray-600 dark:text-gray-400 leading-relaxed text-base">
+            نقوم بمباشرة كافة الإجراءات أمام الجهات الحكومية بما في ذلك أقسام الشرطة والحقوق المدنية والنيابة العامة.
+        </p>
+    </div>
+</div>
+
+<div class="group flex flex-col gap-6 p-8 rounded-2xl border border-gray-100 dark:border-gray-800 bg-background-light dark:bg-[#151a16] hover:border-accent hover:shadow-xl hover:scale-105 transition-all duration-300">
+    <div class="absolute top-0 right-0 w-24 h-24 bg-accent/5 rounded-bl-full -mr-4 -mt-4 transition-transform group-hover:scale-150 group-hover:bg-accent/10"></div>
+    <div class="size-14 rounded-xl bg-primary text-accent flex items-center justify-center shadow-lg group-hover:bg-accent group-hover:text-primary transition-colors">
+        <span class="material-symbols-outlined !text-[32px]">edit_document</span>
+    </div>
+    
+    <div class="flex flex-col gap-3 relative z-10">
+        <h3 class="text-2xl font-bold text-primary dark:text-white group-hover:text-accent transition-colors">صياغة اللوائح والمذكرات القانونية</h3>
+        <p class="text-gray-600 dark:text-gray-400 leading-relaxed text-base">
+            إعداد وصياغة اللوائح الاعتراضية والمذكرات القانونية بمهنية عالية، مع دراسة شاملة للوقائع والأنظمة المعمول بها لدعم موقف العميل أمام الجهات القضائية.
+        </p>
+    </div>
+</div>
+
+
+<div class="group flex flex-col gap-6 p-8 rounded-2xl border border-gray-100 dark:border-gray-800 bg-background-light dark:bg-[#151a16] hover:border-accent hover:shadow-xl hover:scale-105 transition-all duration-300">
+    <div class="absolute top-0 right-0 w-24 h-24 bg-accent/5 rounded-bl-full -mr-4 -mt-4 transition-transform group-hover:scale-150 group-hover:bg-accent/10"></div>
+    <div class="size-14 rounded-xl bg-primary text-accent flex items-center justify-center shadow-lg group-hover:bg-accent group-hover:text-primary transition-colors">
+        <span class="material-symbols-outlined !text-[32px]">work</span>
+    </div>
+    
+    <div class="flex flex-col gap-3 relative z-10">
+        <h3 class="text-2xl font-bold text-primary dark:text-white group-hover:text-accent transition-colors">القضايا العمالية</h3>
+        <p class="text-gray-600 dark:text-gray-400 leading-relaxed text-base">
+            تمثيل أصحاب العمل والموظفين في النزاعات العمالية، وصياغة عقود العمل ومتابعة القضايا أمام الجهات المختصة.
+        </p>
+    </div>
+</div>
+</div>
+</div>
+</div>
+ </section>
+
+
+
+<!-- بداية قسم المكتبة القانونية -->
+<section class="library-section" id="library">
+
+  <h2 class="library-title">المكتبة القانونية</h2>
+
+  <div class="library-grid">
+
+    <!-- الأنظمة واللوائح -->
+    <a href="library.html?category=الأنظمة واللوائح" class="library-card">
+      <img src="images/regulations.png" alt="الأنظمة واللوائح">
+      <h3>الأنظمة واللوائح</h3>
+    </a>
+
+    <!-- ملفات متنوعة -->
+    <a href="library.html?category=ملفات متنوعة" class="library-card">
+      <img src="images/misc_files.png" alt="ملفات متنوعة">
+      <h3>ملفات متنوعة</h3>
+    </a>
+
+    <!-- السوابق القضائية -->
+    <a href="library.html?category=السوابق القضائية" class="library-card">
+      <img src="images/judicial_precedents.png" alt="السوابق القضائية">
+      <h3>السوابق القضائية</h3>
+    </a>
+
+    <!-- الكتب القانونية -->
+<a href="library.html?category=الكتب القانونية" class="library-card">
+  <img src="images/legal_books.png" alt="الكتب القانونية">
+  <h3>الكتب القانونية</h3>
+</a>
+
+    <!-- نماذج خاصة -->
+    <div class="library-card">
+      <img src="images/special_forms.png" alt="نماذج خاصة">
+      <h3>نماذج خاصة</h3>
+    </div>
+
+    <a href="library.html?category=مواقع قانونية" class="library-card">
+  <img src="images/legal_websites.png" alt="مواقع قانونية">
+  <h3>مواقع قانونية</h3>
+</a>
+
+  </div>
+
+</section>
+<!-- نهاية قسم المكتبة القانونية -->
+
+ 
+
+
+
+</section>
+
+
+ <section id="licenses" class="py-16 ">
+  <div class="max-w-[1200px] mx-auto px-6 mb-14 text-right">
+    <div class="flex items-start  justify-start gap-4">
+      <div class="w-[3px] h-12 bg-[#C5A25D]"></div>
+      <div>
+        <h2 class="text-xl sm:text-2xl md:text-4xl font-bold text-gray-900 whitespace-nowrap">
+        التراخيص والعضويات
+        </h2>
+        <p class="text-gray-600 mt-2 max-w-xl">
+          نعتمد على مجموعة من التراخيص والاعتمادات الرسمية التي تعكس موثوقيتنا والتزامنا بالأنظمة في المملكة العربية السعودية.
+        </p>
+           </div>
+    </div>
+  </div>
+  <!-- هنا مكان صور التراخيص والعضويات الأربع -->
+<div class="max-w-[1200px] mx-auto px-6 grid grid-cols-2 gap-6 md:gap-12 text-center">
+  <!-- أعلى اليمين: الموثق -->
+  <div class="flex flex-col items-center">
+    <div class="bg-white p-5 rounded-xl border border-yellow-500 shadow-sm hover:shadow-md transition">
+      <img src="images/Almwathig.img.png"
+           alt="شعار الموثق"
+           class="w-32 h-32 object-contain mx-auto">
+    </div>
+    <p class="mt-4 text-gray-700 font-medium">
+      رقم التوثيق: 45/14757
+    </p>
+  </div>
+
+  <!-- أعلى اليسار: وزارة العدل -->
+  <div class="flex flex-col items-center">
+    <div class="bg-white p-5 rounded-xl border border-yellow-500 shadow-sm hover:shadow-md transition">
+      <img src="images/Moj-logo.png"
+           alt="شعار وزارة العدل"
+           class="w-32 h-32 object-contain mx-auto">
+    </div>
+    <p class="mt-4 text-gray-700 font-medium">
+      رقم الترخيص: 441041
+    </p>
+  </div>
+
+  <!-- أسفل اليمين: الهيئة السعودية للمحامين -->
+  <div class="flex flex-col items-center">
+    <div class="bg-white p-5 rounded-xl border border-yellow-500 shadow-sm hover:shadow-md transition">
+      <img src="images/Img.saudibar.webp"
+           alt="شعار الهيئة السعودية للمحامين"
+           class="w-32 h-32 object-contain mx-auto">
+    </div>
+    <p class="mt-4 text-gray-700 font-medium">
+      رقم العضوية: 131935
+    </p>
+  </div>
+
+  <!-- أسفل اليسار: الهيئة العامة للعقار -->
+  <div class="flex flex-col items-center">
+    <div class="bg-white p-5 rounded-xl border border-yellow-500 shadow-sm hover:shadow-md transition">
+      <img src="images/rega.image.png"
+           alt="شعار الهيئة العامة للعقار"
+           class="w-32 h-32 object-contain mx-auto">
+    </div>
+    <p class="mt-4 text-gray-700 font-medium">
+      رقم الرخصة: 2223004178
+    </p>
+  </div>
+
+</div>
+</section>
+<!-- بداية قسم المكتبة القانونية -->
+<footer class="bg-[#2C423F] text-white py-14">
+
+  <div class="max-w-[1200px] mx-auto px-6 grid md:grid-cols-4 gap-16">
+
+   
+    <div class="flex flex-col items-end text-right gap-4">
+      <div class="flex items-center gap-2">
+        <span class="material-symbols-outlined text-[#C5A25D] text-[22px]">
+          balance
+        </span>
+        <h3 class="text-lg font-bold text-[#C5A25D]">
+          المحامي والموثق عبدالرحمن مبارك القحطاني
+        </h3>
+      </div>
+
+      <p class="text-sm text-gray-300 leading-7 max-w-xs">
+        نسعى لتحقيق العدالة وحماية حقوق عملائنا من خلال تقديم خدمات قانونية متميزة بمعايير عالية.
+      </p>
+    </div>
+
+    <div class="flex flex-col items-end text-right gap-4">
+      <h4 class="font-bold border-b border-[#C5A25D] pb-2 w-fit">
+        تواصل معنا
+      </h4>
+
+      <div class="flex flex-col items-end gap-2">
+        <span class="text-sm text-gray-300" dir="ltr">
+          +966 56 466 6226
+        </span>
+
+        <span class="text-sm text-gray-300">
+          d7-179@hotmail.com
+        </span>
+      </div>
+    </div>
+
+  
+    <div class="flex flex-col items-end text-right gap-4">
+      <h4 class="font-bold border-b border-[#C5A25D] pb-2 w-fit">
+        روابط سريعة
+      </h4>
+
+      <a href="#" class="text-sm text-gray-300 hover:text-[#C5A25D]">الرئيسية</a>
+      <a href="#" class="text-sm text-gray-300 hover:text-[#C5A25D]">عن المكتب</a>
+      <a href="#" class="text-sm text-gray-300 hover:text-[#C5A25D]">خدماتنا</a>
+    </div>
+
+   
+    <div class="flex flex-col items-end text-right gap-4">
+      <h4 class="font-bold border-b border-[#C5A25D] pb-2 w-fit">
+        مواقعنا
+      </h4>
+
+      <div class="flex items-center gap-3">
+        <iframe src="https://maps.google.com/maps?q=Jazan&z=12&output=embed"
+                class="w-20 h-20 rounded shrink-0"></iframe>
+        <span class="text-sm text-gray-300">
+          جازان - المملكة العربية السعودية
+        </span>
+      </div>
+
+      <div class="flex items-center gap-3">
+        <iframe src="https://maps.google.com/maps?q=Abha&z=12&output=embed"
+                class="w-20 h-20 rounded shrink-0"></iframe>
+        <span class="text-sm text-gray-300">
+          أبها - المملكة العربية السعودية
+        </span>
+      </div>
+    </div>
+
+  </div>
+
+
+  <div class="mt-14 border-t border-white/20 pt-5 text-center text-sm text-gray-300">
+    ©️ 2026 مكتب المحامي القحطاني - جميع الحقوق محفوظة
+  </div>
+
+</footer>
+
+
+
+<a class="fixed bottom-6 left-6 z-50 flex items-center justify-center gap-3 px-5 h-14 bg-[#25D366] text-white rounded-full shadow-xl hover:bg-[#20bd5a] transition-all"
+   href="https://wa.me/966564666226" target="_blank">
+  <span class="material-symbols-outlined text-[28px]">chat</span>
+  <span class="font-bold text-base hidden sm:inline">واتساب</span>
+</a>
+
+<div id="authModal" class="auth-modal" role="dialog" aria-modal="true" aria-labelledby="authTitle">
+  <div class="relative w-full max-w-md rounded-2xl bg-background-light p-6 shadow-2xl border border-accent/30">
+    <button type="button" id="authClose" aria-label="إغلاق" class="absolute top-3 end-3 text-2xl leading-none text-gray-500 hover:text-primary">&times;</button>
+   <button type="button" id="loginBtn"
+class="h-7 px-2 text-[10px] leading-tight md:h-10 md:px-4 md:text-sm rounded-lg border border-primary text-primary font-bold hover:bg-primary hover:text-accent transition-colors">
+تسجيل دخول
+</button>
+
+    <div id="authStepEmail">
+      <p class="text-sm text-gray-700 mb-3">أدخل بريدك الإلكتروني وسنرسل لك رمز تحقق.</p>
+      <form id="authEmailForm" class="space-y-3">
+        <input id="authEmail" type="email" dir="ltr" autocomplete="email" required placeholder="name@example.com" class="w-full rounded-lg border border-gray-300 bg-white px-3 py-2 focus:border-accent focus:ring-accent">
+        <button id="authSendBtn" type="submit" class="w-full h-11 rounded-lg bg-primary text-accent font-bold hover:bg-primary-hover transition-colors">إرسال الرمز</button>
+      </form>
+    </div>
+
+    <div id="authStepCode" class="step-hidden">
+      <p class="text-sm text-gray-700 mb-1">أرسلنا رمزاً من 6 أرقام إلى:</p>
+      <p id="authShownEmail" data-no-i18n dir="ltr" class="text-sm font-bold text-primary mb-3 break-all"></p>
+      <form id="authCodeForm" class="space-y-3">
+        <input id="authCode" type="text" inputmode="numeric" maxlength="6" dir="ltr" autocomplete="one-time-code" required placeholder="000000" class="w-full rounded-lg border border-gray-300 bg-white px-3 py-2 text-center text-xl tracking-[0.5em] focus:border-accent focus:ring-accent">
+        <button id="authVerifyBtn" type="submit" class="w-full h-11 rounded-lg bg-primary text-accent font-bold hover:bg-primary-hover transition-colors">تأكيد ودخول</button>
+      </form>
+      <div class="flex justify-between mt-3 text-sm">
+        <button type="button" id="authChangeEmail" class="text-primary underline">تغيير البريد</button>
+        <button type="button" id="authResend" class="text-primary underline">إعادة إرسال الرمز</button>
+      </div>
+    </div>
+
+    <p id="authError" data-no-i18n class="mt-3 text-sm text-red-700 min-h-[1.25rem]"></p>
+  </div>
+</div>
+
+<script src="js/i18n.js"></script>
+<script src="js/common.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

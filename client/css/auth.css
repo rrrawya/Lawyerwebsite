@@ -1,0 +1,9 @@
+/* Styles for the login modal, booking and dashboard pages.
+   Kept in its own file so it never collides with your own style.css */
+.auth-modal{display:none;position:fixed;inset:0;z-index:10000;align-items:center;justify-content:center;background:rgba(0,0,0,.5);padding:1rem}
+.auth-modal.open{display:flex}
+.step-hidden {
+  display: none !important;
+}
+.chip-selected{background:#2C423F;color:#c5A25D;border-color:#2C423F}
+.chip-disabled{opacity:.4;text-decoration:line-through;cursor:not-allowed}
